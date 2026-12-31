@@ -2,11 +2,10 @@
   <img src="lumenplus-banner-3-bold.png" alt="Lumen+ banner" width="100%">
 </p>
 
-<p align="center">
-  <img src="lumenplus-1-plus.png" alt="Lumen+ logo" width="120">
-</p>
-
-<h1 align="center">Lumen+</h1>
+<h1 align="center">
+  <img src="lumenplus-1-plus.png" alt="" width="42" align="absmiddle">
+  Lumen+
+</h1>
 
 <p align="center">
   <a href="https://discord.gg/y9ksXmXqSN"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white" alt="Join our Discord"></a>
