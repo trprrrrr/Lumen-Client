@@ -78,6 +78,14 @@ The table below compares named features found in the supplied JAR files. A dash 
 
 ## Screenshots
 
+Lumens HUD's
+
+### <img src="assets/lumenhuds.png" alt="Lumen Lite logo" width="20"> 
+
+### Lumens GUI
+
+### <img src="assets/lumengui.png" alt="Lumen Lite logo" width="20"> 
+
 Add screenshots of the client interface here.
 
 <!-- Replace the example paths below with your screenshot filenames. -->
