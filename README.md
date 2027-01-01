@@ -6,7 +6,7 @@
 
 **A custom Minecraft client with two editions: Lumen+ and Lumen Lite.**
 
-[Discord Community](YOUR_DISCORD_INVITE_HERE) · [Releases](../../releases) · [Report a Bug](../../issues)
+[![Discord](https://img.shields.io/badge/Join%20us-Discord-7289da?logo=discord)](https://discord.gg/y9ksXmXqSN)    · [Releases](../../releases) · [Report a Bug](../../issues)
 
 </div>
 
