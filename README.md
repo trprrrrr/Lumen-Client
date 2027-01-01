@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/lumen-plus.webp" alt="Lumen+ logo" width="150">
+<img src="assets/banner" alt="Lumen+ logo" width="150">
 
 # Lumen Client
 
@@ -18,13 +18,13 @@ Lumen is available in two editions. **Lumen Lite** is identified in its mod meta
 
 ### Lumen+
 
-<img src="assets/l.png" alt="Lumen+ logo" width="120">
+<img src="assets/plus.png" alt="Lumen+ logo" width="120">
 
 The expanded edition of Lumen, with additional modules such as Auto Tool, Clear Inventory, Pearl Bypass, Chunk Bypass, Farm ESP, and Glow.
 
 ### Lumen Lite
 
-<img src="assets/lumen-lite.webp" alt="Lumen Lite logo" width="120">
+<img src="assets/plus.webp" alt="Lumen Lite logo" width="120">
 
 The free edition of Lumen, with a selection of combat, movement, visual, HUD, and utility modules.
 
