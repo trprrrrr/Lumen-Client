@@ -30,7 +30,7 @@ The table below compares named features found in the supplied JAR files. A dash 
 
 | Feature | Lumen+ | Lumen Lite |
 |---|:---:|:---:|
-| Totem | ✓ | ✓ |
+| Auto Totem | ✓ | ✓ |
 | Trigger Bot | ✓ | ✓ |
 | Auto Clicker | ✓ | ✓ |
 | AFK Mine | ✓ | ✓ |
