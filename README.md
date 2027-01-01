@@ -80,11 +80,11 @@ The table below compares named features found in the supplied JAR files. A dash 
 
 Lumens HUD's
 
-### <img src="assets/lumenhuds.png" alt="Lumen Lite logo" width="20"> 
+### <img src="assets/lumenhuds.png" alt="Lumen Lite logo" width="700"> 
 
 ### Lumens GUI
 
-### <img src="assets/lumengui.png" alt="Lumen Lite logo" width="20"> 
+### <img src="assets/lumengui.png" alt="Lumen Lite logo" width="700"> 
 
 Add screenshots of the client interface here.
 
