@@ -1,64 +1,168 @@
-<p align="center">
-  <img src="lumenplus-banner-3-bold.png" alt="Lumen+ banner" width="100%">
-</p>
+<div align="center">
 
-<h1 align="center">
-  <img src="lumenplus-1-plus.png" alt="" width="42" align="absmiddle">
-  Lumen+
-</h1>
+<img src="assets/lumen-plus.webp" alt="Lumen+ logo" width="150">
 
-<p align="center">
-  <a href="https://discord.gg/y9ksXmXqSN"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white" alt="Join our Discord"></a>
-</p>
+# Lumen Client
 
-A client-side Fabric mod for relaxed survival play: a clean HUD, custom menus and a few handy conveniences.
+**A custom Minecraft client with two editions: Lumen+ and Lumen Lite.**
 
-> **Status:** in development. There is no release yet.
+[Discord Community](YOUR_DISCORD_INVITE_HERE) · [Releases](../../releases) · [Report a Bug](../../issues)
 
-## Planned features
+</div>
 
-**HUD**
-- HUD editor and module list
-- Coordinates, FPS, BPS and keystrokes
-- Armor status and totem counter
+---
 
-**Visuals**
-- Split-view ClickGUI
-- Custom main menu, pause menu and loading screen
-- Themes, fonts and custom skies
-- Custom crosshair, block outline, hand glow and slow swing
+## Editions
 
-**Convenience**
-- Zoom, auto sprint, toggle sneak and no hurt cam
-- Shulker tooltip
+Lumen is available in two editions. **Lumen Lite** is identified in its mod metadata as the free edition of Lumen+. **Lumen+** includes additional modules and features.
 
-**Own worlds only** (singleplayer, LAN or your own server)
-- Auto totem, auto armor, auto mine, fast place and freecam
+### Lumen+
 
-**Performance**
-- Entity distance culling, fewer particles, no clouds and background FPS saver
+<img src="assets/lumen-plus.webp" alt="Lumen+ logo" width="120">
 
-## Requirements
+The expanded edition of Lumen, with additional modules such as Auto Tool, Clear Inventory, Pearl Bypass, Chunk Bypass, Farm ESP, and Glow.
 
-| Requirement | Version |
-|---|---|
-| Minecraft | 26.2 |
-| Fabric Loader | 0.19.5 or newer |
-| Fabric API | Matching your Minecraft version |
-| Java | 25 or newer |
+### Lumen Lite
+
+<img src="assets/lumen-lite.webp" alt="Lumen Lite logo" width="120">
+
+The free edition of Lumen, with a selection of combat, movement, visual, HUD, and utility modules.
+
+## Feature comparison
+
+The table below compares named features found in the supplied JAR files. A dash means the feature was not identified in that build's feature-name list.
+
+| Feature | Lumen+ | Lumen Lite |
+|---|:---:|:---:|
+| Totem | ✓ | ✓ |
+| Trigger Bot | ✓ | ✓ |
+| Auto Clicker | ✓ | ✓ |
+| AFK Mine | ✓ | ✓ |
+| Auto Mine | ✓ | ✓ |
+| Fast Place | ✓ | ✓ |
+| Auto Sprint | ✓ | ✓ |
+| Auto Walk | ✓ | ✓ |
+| Auto Jump | ✓ | ✓ |
+| Auto Tool | ✓ | — |
+| HUD | ✓ | ✓ |
+| Arraylist | ✓ | ✓ |
+| Discord Presence | ✓ | ✓ |
+| Auto Reconnect | ✓ | ✓ |
+| Better Pie Chart | ✓ | ✓ |
+| Coordinates | ✓ | ✓ |
+| FPS Display | ✓ | ✓ |
+| Amethyst Geodes | ✓ | ✓ |
+| Storage Reminder | ✓ | ✓ |
+| Player ESP | ✓ | ✓ |
+| Fullbright | ✓ | ✓ |
+| Hide Mobs | ✓ | ✓ |
+| Hide Items | ✓ | ✓ |
+| Fewer Particles | ✓ | ✓ |
+| No Clouds | ✓ | ✓ |
+| Custom Main Menu | ✓ | ✓ |
+| Shulker Tooltip | ✓ | ✓ |
+| Totem Counter | ✓ | ✓ |
+| Armor Status | ✓ | ✓ |
+| Keystrokes | ✓ | ✓ |
+| Zoom | ✓ | ✓ |
+| FPS Boost | ✓ | ✓ |
+| Toggle Sneak | ✓ | ✓ |
+| No Hurt Cam | ✓ | ✓ |
+| BPS | ✓ | ✓ |
+| Pearl Bypass | ✓ | — |
+| Chunk Bypass | ✓ | — |
+| Farm ESP | ✓ | — |
+| Entity ESP | ✓ | ✓ |
+| Block Info | ✓ | ✓ |
+| Glow | ✓ | — |
+| Clear Inventory | ✓ | — |
+| Custom Sky | ✓ | ✓ |
+
+> Feature names are taken from the supplied builds. Availability and behaviour may vary by Minecraft version, server, and configuration. The comparison does not claim that every listed module is enabled by default.
+
+## Screenshots
+
+Add screenshots of the client interface here.
+
+<!-- Replace the example paths below with your screenshot filenames. -->
+
+<!--
+![Lumen menu](screenshots/lumen-menu.png)
+![Lumen HUD](screenshots/lumen-hud.png)
+-->
 
 ## Installation
 
-Once a release is available:
+Both supplied builds target **Minecraft 26.2** and require:
 
-1. Install Fabric Loader for Minecraft 26.2.
-2. Put Fabric API and the mod's `.jar` in your `mods` folder.
-3. Launch the game with the Fabric profile.
+- Minecraft Java Edition 26.2
+- Java 25 or newer
+- Fabric Loader 0.19.5 or newer
+- Fabric API
 
-## Fair play
+1. Install the required Minecraft version.
+2. Install Fabric Loader.
+3. Add Fabric API to your `mods` folder.
+4. Download the edition you want from the [Releases](../../releases) page.
+5. Place the selected Lumen JAR in your Minecraft `mods` folder.
+6. Start Minecraft using your Fabric installation.
 
-Use this mod only where everyone playing is happy with it. Follow the rules of any server you join.
+**Important:** Do not install Lumen+ and Lumen Lite together. The Lite build declares that it conflicts with Lumen Client.
 
-## Community
+## Controls
 
-Questions, ideas or bug reports? [Join the Discord](https://discord.gg/y9ksXmXqSN).
+Open the Minecraft Controls menu and look for the **Lumen Client** category to view or change the available keybinds.
+
+The supplied builds include a keybind for opening the Lumen menu and a Freecam keybind.
+
+## Community & Support
+
+<div align="center">
+
+### Join the Lumen Discord
+
+Get updates, ask questions, share feedback, and get help with Lumen.
+
+**[JOIN THE DISCORD](YOUR_DISCORD_INVITE_HERE)**
+
+</div>
+
+Replace `YOUR_DISCORD_INVITE_HERE` with your permanent Discord invite URL.
+
+## Bug Reports & Suggestions
+
+Found a bug or have an idea for a new feature?
+
+[Open an issue](../../issues) and include:
+- Which edition you are using (Lumen+ or Lumen Lite)
+- Your Minecraft version
+- Your relevant logs or screenshots
+- Steps to reproduce the issue
+
+## Technical Information
+
+| Detail | Lumen+ | Lumen Lite |
+|---|---|---|
+| Mod name | Lumen Client | Lumen Lite |
+| Mod ID | `lumenclient` | `lumenlite` |
+| Build version | `2.35.0` | `1.1.1` |
+| Minecraft | `26.2` | `26.2` |
+| Loader | Fabric | Fabric |
+| Java | 25+ | 25+ |
+| Environment | Client-side | Client-side |
+
+## Disclaimer
+
+Lumen Client is an independent project and is not affiliated with, endorsed by, or associated with Mojang Studios or Microsoft.
+
+Minecraft is a trademark of Mojang Studios.
+
+---
+
+<div align="center">
+
+**Lumen Client**
+
+*Thanks for checking out Lumen!*
+
+</div>
