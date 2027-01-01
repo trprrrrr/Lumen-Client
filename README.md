@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Lumen+ logo" width="150">
+<img src="assets/banner.png" alt="Lumen+ logo" width="700">
 
 # Lumen Client
 
