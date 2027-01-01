@@ -14,7 +14,7 @@
 
 ## Editions
 
-Lumen is available in two editions. **Lumen Lite** is identified in its mod metadata as the free edition of Lumen+. **Lumen+** includes additional modules and features.
+Lumen is available in two editions. **Lumen Lite** is the free edition of Lumen+. **Lumen+** includes additional modules and features.
 
 ### <img src="assets/plus.png" alt="Lumen+ logo" width="20"> Lumen+
 
@@ -74,7 +74,7 @@ The table below compares named features found in the supplied JAR files. A dash 
 | Clear Inventory | ✓ | — |
 | Custom Sky | ✓ | ✓ |
 
-> Feature names are taken from the supplied builds. Availability and behaviour may vary by Minecraft version, server, and configuration. The comparison does not claim that every listed module is enabled by default.
+> Not all features are shown here 
 
 ## Screenshots
 
