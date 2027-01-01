@@ -78,7 +78,7 @@ The table below compares named features found in the supplied JAR files. A dash 
 
 ## Screenshots
 
-Lumens HUD's
+### Lumens HUD's
 
 ### <img src="assets/lumenhuds.png" alt="Lumen Lite logo" width="700"> 
 
@@ -86,18 +86,9 @@ Lumens HUD's
 
 ### <img src="assets/lumengui.png" alt="Lumen Lite logo" width="700"> 
 
-Add screenshots of the client interface here.
-
-<!-- Replace the example paths below with your screenshot filenames. -->
-
-<!--
-![Lumen menu](screenshots/lumen-menu.png)
-![Lumen HUD](screenshots/lumen-hud.png)
--->
-
 ## Installation
 
-Both supplied builds target **Minecraft 26.2** and require:
+The .jar is supplied for **Minecraft 26.2** and require:
 
 - Minecraft Java Edition 26.2
 - Java 25 or newer
@@ -111,14 +102,6 @@ Both supplied builds target **Minecraft 26.2** and require:
 5. Place the selected Lumen JAR in your Minecraft `mods` folder.
 6. Start Minecraft using your Fabric installation.
 
-**Important:** Do not install Lumen+ and Lumen Lite together. The Lite build declares that it conflicts with Lumen Client.
-
-## Controls
-
-Open the Minecraft Controls menu and look for the **Lumen Client** category to view or change the available keybinds.
-
-The supplied builds include a keybind for opening the Lumen menu and a Freecam keybind.
-
 ## Community & Support
 
 <div align="center">
@@ -127,11 +110,9 @@ The supplied builds include a keybind for opening the Lumen menu and a Freecam k
 
 Get updates, ask questions, share feedback, and get help with Lumen.
 
-**[JOIN THE DISCORD](YOUR_DISCORD_INVITE_HERE)**
+[![Discord](https://img.shields.io/badge/Join%20us-Discord-7289da?logo=discord)](https://discord.gg/y9ksXmXqSN)
 
 </div>
-
-Replace `YOUR_DISCORD_INVITE_HERE` with your permanent Discord invite URL.
 
 ## Bug Reports & Suggestions
 
