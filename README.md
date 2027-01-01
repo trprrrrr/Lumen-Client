@@ -20,9 +20,7 @@ Lumen is available in two editions. **Lumen Lite** is identified in its mod meta
 
 The expanded edition of Lumen, with additional modules such as Auto Tool, Clear Inventory, Pearl Bypass, Chunk Bypass, Farm ESP, and Glow.
 
-### Lumen Lite
-
-<img src="assets/plus.webp" alt="Lumen Lite logo" width="120">
+### <img src="assets/lite.png" alt="Lumen Lite logo" width="20"> Lumen Lite
 
 The free edition of Lumen, with a selection of combat, movement, visual, HUD, and utility modules.
 
