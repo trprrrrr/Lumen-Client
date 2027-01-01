@@ -39,7 +39,7 @@ The table below compares named features found in the supplied JAR files. A dash 
 | Auto Sprint | ✓ | ✓ |
 | Auto Walk | ✓ | ✓ |
 | Auto Jump | ✓ | ✓ |
-| Auto Tool | ✓ | — |
+| Auto Tool | ✓ | ✓ |
 | HUD | ✓ | ✓ |
 | Arraylist | ✓ | ✓ |
 | Discord Presence | ✓ | ✓ |
@@ -47,8 +47,8 @@ The table below compares named features found in the supplied JAR files. A dash 
 | Better Pie Chart | ✓ | ✓ |
 | Coordinates | ✓ | ✓ |
 | FPS Display | ✓ | ✓ |
-| Amethyst Geodes | ✓ | ✓ |
-| Storage Reminder | ✓ | ✓ |
+| Chunk Activity | ✓ | ✓ |
+| Storage ESP | ✓ | ✓ |
 | Player ESP | ✓ | ✓ |
 | Fullbright | ✓ | ✓ |
 | Hide Mobs | ✓ | ✓ |
